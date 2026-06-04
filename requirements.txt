@@ -1,0 +1,10 @@
+# Python 3.10+
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+statsmodels>=0.14
+matplotlib>=3.7
+seaborn>=0.12
+nbformat>=5.9
+nbclient>=0.9
+jupyter>=1.0
